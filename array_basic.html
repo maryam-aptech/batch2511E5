@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Basic JavaScript Arrays</title>
+</head>
+<body>
+  <h1>⭐ Basic JavaScript Arrays for Beginners ⭐</h1>
+  <hr>
+
+  <script>
+    // 1️⃣ Simple Array
+    document.write("<h3>1. Simple Array</h3>");
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+    document.write("Fruits: " + fruits + "<br><br>");
+
+    // 2️⃣ Numeric Array
+    document.write("<h3>2. Numeric Array</h3>");
+    let numbers = [10, 20, 30, 40, 50];
+    document.write("Numbers: " + numbers + "<br><br>");
+
+    // 3️⃣ String Array
+    document.write("<h3>3. String Array</h3>");
+    let colors = ["Red", "Green", "Blue", "Yellow"];
+    document.write("Colors: " + colors + "<br><br>");
+
+    // 4️⃣ Mixed Array
+    document.write("<h3>4. Mixed Array</h3>");
+    let mixed = ["Maryam", 25, true, 9.8];
+    document.write("Mixed Values: " + mixed + "<br><br>");
+
+    // 5️⃣ Accessing Array Elements
+    document.write("<h3>5. Accessing Array Elements</h3>");
+    document.write("First Fruit: " + fruits[0] + "<br>");
+    document.write("Second Fruit: " + fruits[1] + "<br><br>");
+
+    // 6️⃣ Changing Array Value
+    document.write("<h3>6. Changing Array Value</h3>");
+    fruits[2] = "Grapes";
+    document.write("Updated Fruits: " + fruits + "<br><br>");
+
+    // 7️⃣ Adding Elements
+    document.write("<h3>7. Adding Elements</h3>");
+    fruits.push("Pineapple");  // add at end
+    document.write("After push(): " + fruits + "<br>");
+    fruits.unshift("Cherry");  // add at start
+    document.write("After unshift(): " + fruits + "<br><br>");
+
+    // 8️⃣ Removing Elements
+    document.write("<h3>8. Removing Elements</h3>");
+    fruits.pop();    // remove from end
+    document.write("After pop(): " + fruits + "<br>");
+    fruits.shift();  // remove from start
+    document.write("After shift(): " + fruits + "<br><br>");
+
+    // 9️⃣ Array Length
+    document.write("<h3>9. Array Length</h3>");
+    document.write("Total Fruits: " + fruits.length + "<br><br>");
+
+    // 🔟 Loop through Array
+    document.write("<h3>10. Loop through Array</h3>");
+    for(let i = 0; i < fruits.length; i++){
+      document.write((i+1) + ". " + fruits[i] + "<br>");
+    }
+    document.write("<br>");
+
+    // 1️⃣1️⃣ Combine Two Arrays
+    document.write("<h3>11. Combine Two Arrays</h3>");
+    let girls = ["Sara", "Ayesha"];
+    let boys = ["Ali", "Ahmed"];
+    let students = girls.concat(boys);
+    document.write("Combined Array: " + students + "<br><br>");
+
+    // 1️⃣2️⃣ Slice (copy part)
+    document.write("<h3>12. Slice Method</h3>");
+    let part = fruits.slice(1, 3);
+    document.write("Slice (1,3): " + part + "<br><br>");
+
+    // 1️⃣3️⃣ Splice (add/remove in middle)
+    document.write("<h3>13. Splice Method</h3>");
+    fruits.splice(2, 1, "Kiwi");
+    document.write("After Splice: " + fruits + "<br><br>");
+
+    // 1️⃣4️⃣ Reverse and Sort
+    document.write("<h3>14. Reverse and Sort</h3>");
+    let cities = ["Lahore", "Karachi", "Multan", "Islamabad"];
+    document.write("Original: " + cities + "<br>");
+    document.write("Sorted: " + cities.sort() + "<br>");
+    document.write("Reversed: " + cities.reverse() + "<br><br>");
+
+    // 1️⃣5️⃣ IndexOf and Includes
+    document.write("<h3>15. indexOf and includes()</h3>");
+    document.write("Index of Mango: " + fruits.indexOf("Mango") + "<br>");
+    document.write("Includes Orange? " + fruits.includes("Orange") + "<br><br>");
+
+    // 1️⃣6️⃣ Array of Arrays (2D Array)
+    document.write("<h3>16. 2D Array (Array of Arrays)</h3>");
+    let studentsData = [
+      ["Ali", 18, "A"],
+      ["Sara", 19, "B"],
+      ["Maryam", 20, "A+"]
+    ];
+    for(let i=0; i<studentsData.length; i++){
+      document.write("Name: " + studentsData[i][0] + ", Age: " + studentsData[i][1] + ", Grade: " + studentsData[i][2] + "<br>");
+    }
+    document.write("<br>");
+
+    // 1️⃣7️⃣ Array of Objects
+    document.write("<h3>17. Array of Objects</h3>");
+    let people = [
+      {name: "Ali", age: 18},
+      {name: "Sara", age: 19},
+      {name: "Maryam", age: 20}
+    ];
+    for(let i=0; i<people.length; i++){
+      document.write(people[i].name + " is " + people[i].age + " years old.<br>");
+    }
+    document.write("<br>");
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+
+@keyframes myanm{
+
+0%{background-color: blue;left: 0px;top: 0px;}
+25%{background-color: brown;left: 200px;top: 0px;}
+50%{background-color: cyan;left: 200px;top: 200px;}
+75%{background-color: black;left: 0px;top: 200px;}
+100%{background-color: deeppink;left: 0px;top: 0px;}
+
+
+}
+@keyframes myanm1{
+from{background-color:green;}
+to{background-color:pink;}
+}
+#div1{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    animation-name:myanm;
+    animation-duration: 10s;
+ 
+   
+   
+}
+#div2{
+    width: 200px;
+    height: 200px;
+    background-color:brown;
+    animation-name:myanm1;
+    animation-duration: 5s;
+    /* animation-iteration-count: 2; */
+     animation-delay: 3s;
+}
+
+    </style>
+</head>
+<body>
+    
+
+<div id="div1">
+    <h1>Div Text</h1>
+</div><br><br><br><br><br><br><br><br><br><br><br><br>
+<div id="div2"></div>
+</body>
+</html>
